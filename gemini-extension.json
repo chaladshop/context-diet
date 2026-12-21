@@ -1,0 +1,15 @@
+{
+  "name": "context-diet",
+  "version": "0.1.0",
+  "description": "Zero-Dependency Repo Token-Budget Analyzer & .claudeignore/.cursorignore Optimizer + stdio MCP Server",
+  "contextFileName": "skills/context-diet/SKILL.md",
+  "mcpServers": {
+    "context-diet": {
+      "command": "python3",
+      "args": [
+        "context_diet.py",
+        "mcp"
+      ]
+    }
+  }
+}

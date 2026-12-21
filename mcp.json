@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "context-diet": {
+      "command": "python3",
+      "args": [
+        "context_diet.py",
+        "mcp"
+      ],
+      "env": {}
+    }
+  }
+}
