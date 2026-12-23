@@ -1,5 +1,7 @@
 # context-diet
 
+![context-diet live token-waste scan demo](https://www.chaladshop.store/demos/media/demo-context-diet.gif)
+
 **Zero-Dependency Repo Token-Budget Analyzer & .claudeignore/.cursorignore Optimizer + stdio MCP Server**
 
 Cut Claude Code and Cursor token waste by up to 60%. Scan any codebase locally to rank token-hog folders/files, calculate context-window usage %, and auto-generate clean .claudeignore / .cursorignore files.
