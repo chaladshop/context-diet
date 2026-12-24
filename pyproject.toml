@@ -1,16 +1,37 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "context-diet"
+name = "chaladshop-context-diet"
 version = "0.1.0"
 description = "Zero-Dependency Repo Token-Budget Analyzer & .claudeignore/.cursorignore Optimizer + stdio MCP Server"
 readme = "README.md"
-license = {text = "MIT"}
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
+dependencies = []
+authors = [{name = "Chaladshop AI Tools", email = "hello@chaladshop.store"}]
+keywords = ["mcp", "ai-agents", "tokens", "context-window", "claudeignore", "cursorignore", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://www.chaladshop.store"
+Repository = "https://github.com/chaladshop/context-diet"
+Issues = "https://github.com/chaladshop/context-diet/issues"
 
 [project.scripts]
+chaladshop-context-diet = "context_diet:main"
 context-diet = "context_diet:main"
 
 [tool.setuptools]
