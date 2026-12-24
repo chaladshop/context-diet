@@ -1,6 +1,8 @@
 # context-diet
 
-![context-diet live token-waste scan demo](https://www.chaladshop.store/demos/media/demo-context-diet.gif)
+[![context-diet 29s narrated HD demo](https://www.chaladshop.store/demos/media/demo-context-diet.gif)](https://www.chaladshop.store/demos/media/demo-context-diet.mp4)
+
+> 🎬 **[Watch the 29-second narrated 1280×720 HD demo (with audio) ↗](https://www.chaladshop.store/demos/media/demo-context-diet.mp4)** · **[Live Storefront & SHA-256 Manifest](https://www.chaladshop.store/)**
 
 **Zero-Dependency Repo Token-Budget Analyzer & .claudeignore/.cursorignore Optimizer + stdio MCP Server**
 
